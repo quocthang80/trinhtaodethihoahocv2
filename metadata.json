@@ -1,0 +1,5 @@
+{
+  "name": "Trình tạo câu hỏi Hóa học",
+  "description": "Một ứng dụng web để tạo, quản lý và xuất các câu hỏi trắc nghiệm Hóa học tương tác, hỗ trợ các công thức phức tạp bằng KaTeX.",
+  "requestFramePermissions": []
+}
